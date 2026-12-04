@@ -1,0 +1,35 @@
+##############################################################################################################
+#####  
+#####                                         PVS LVS COMPARISON
+#####  
+#####  Version                       :   22.20-p031
+#####  NVN Run Start                 :   Tue Nov  3 00:21:59 2026
+#####  ERC Summary File              :   03_AND01.sum
+#####  Extraction Report File        :   03_AND01.rep
+#####  Comparison Report File        :   03_AND01.rep.cls
+#####  Top Cell                      :   03_AND01  <vs>  03_AND01
+#####  
+#####  Run Result                    :   MATCH
+#####  
+#####  Run Summary                   :   [WARN]  Extraction Warnings (refer to Extraction Report File)
+#####                                :   [INFO]  ERC Results: Empty
+#####  
+#####  Layout Design                 :   VLSI_FASTGATERL_GPDK45 03_AND01 layout
+#####  Schematic File                :   /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/03_AND_veri/03_AND01.cdl (cdl)
+#####  Rules File                    :   /home/train/VLSI_FASTGATERL_GPDK45/my.rul
+#####                                :   /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/03_AND_veri/.technology.rul
+#####  Pin Swap File                 :   03_AND01.rep.cps
+#####  
+#####  Extraction CPU Time           :   0h 0m 0s - (0s)
+#####  Extraction Exec Time          :   0h 0m 11s - (11s)
+#####  Extraction Peak Memory Usage  :   28.00MB
+#####  NVN CPU Time                  :   0h 0m 0s - (0s)                 
+#####  NVN Exec Time                 :   0h 0m 1s - (1s)                 
+#####  NVN Peak Memory Usage         :   250.69MB
+#####  LVS Total CPU Time            :   0h 0m 0s - (0s)                 
+#####  LVS Total Exec Time           :   0h 0m 12s - (12s)               
+#####  LVS Total Peak Memory Usage   :   250.69MB
+#####  
+##############################################################################################################
+
+

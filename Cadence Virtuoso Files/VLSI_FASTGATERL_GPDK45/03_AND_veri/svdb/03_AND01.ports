@@ -1,0 +1,7 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary 03_AND01
+A 3 A 60 3030 metal1_conn
+VDD 6 VDD 2720 4560 metal1_conn
+B 1 B 60 1910 metal1_conn
+GND 4 GND 2720 60 metal1_conn
+Y 5 Y 5330 1930 metal1_conn

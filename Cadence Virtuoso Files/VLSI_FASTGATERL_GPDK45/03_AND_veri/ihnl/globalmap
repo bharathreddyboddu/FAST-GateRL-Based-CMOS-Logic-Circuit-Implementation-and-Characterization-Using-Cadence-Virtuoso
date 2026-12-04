@@ -1,0 +1,8 @@
+CADENCE IHNL11140
+$model
+VLSI_FASTGATERL_GPDK45/03_AND01/schematic 03_AND01
+$endmodel
+$net
+$endnet
+$param
+$endparam
