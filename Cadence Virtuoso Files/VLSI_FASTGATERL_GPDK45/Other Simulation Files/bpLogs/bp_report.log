@@ -1,0 +1,270 @@
+Info:    ================================================================================
+Info:    2026/11/02 17:31:37: Module Placer - Start
+Info:    ================================================================================
+Info:    
+Info:    ================================================================================
+Info:    2026/11/02 17:31:37: Module Placer - Options
+Info:    ================================================================================
+Info:    initial                   =       true
+Info:    improve                   =       true
+Info:    refine                    =       true
+Info:    effort                    =          3
+Info:    num_solutions             =          3
+Info:    adjust_core               =      false
+Info:    
+Info:    ================================================================================
+Info:    2026/11/02 17:31:37: Module Placer - Reading
+Info:    ================================================================================
+Info:    
+Info:    ================================================================================
+Info:    2026/11/02 17:31:37: Module Placer - Initial report
+Info:    ================================================================================
+Info:    blocks                    =          7
+Info:         free                 =          7
+Info:         soft                 =          7
+Info:    IOs                       =          5
+Info:         IO terms             =          5
+Info:              fixed           =          5
+Info:    ports                     =         33
+Info:    nets                      =          7
+Info:         with weight > 1      =          7
+Info:         average ports        =      4.714
+Info:    constraints               =         21
+Info:         block to block       =         21
+Info:    block dimension x
+Info:         min                  =      0.595 um
+Info:         max                  =      0.595 um
+Info:         average              =      0.595 um
+Info:    block dimension y
+Info:         min                  =      0.320 um
+Info:         max                  =      0.320 um
+Info:         average              =      0.320 um
+Info:    block area
+Info:         number               =          7
+Info:         min                  = 1.9040e-01 um^2
+Info:         max                  = 1.9040e-01 um^2
+Info:         average              = 1.9040e-01 um^2
+Info:         variance             =          0
+Info:         deviation            =          0
+Info:         total                = 1.3328e+00 um^2
+Info:         soft                 =     100.00 %
+Info:    core
+Info:         left                 =      0.260 um
+Info:         bottom               =      0.260 um
+Info:         right                =      1.230 um
+Info:         top                  =      1.920 um
+Info:         dimension x          =      0.970 um
+Info:         dimension y          =      1.660 um
+Info:         area                 = 1.6102e+00 um^2
+Info:         aspect ratio         =     0.5843
+Info:         utilization          =      83.44 %
+Info:         utilization(haloed)  =      83.44 %
+Info:    placement grid
+Info:         hard block / black box
+Info:              start           = (0.000, 0.000) um
+Info:              step            = (0.005, 0.005) um
+Info:         soft block          
+Info:              start           = (0.000, 0.000) um
+Info:              step            = (0.005, 0.005) um
+Info:    resize
+Info:         soft block          
+Info:              step            = (0.005, 0.005) um
+Info:         black box           
+Info:              step            = (0.005, 0.005) um
+Warning: IO terminal <A> is inside the core.
+Warning: IO terminal <B> is inside the core.
+Warning: IO terminal <Y> is inside the core.
+Warning: soft block <NM0> port <S> is outside boundary.
+Warning: soft block <NM0> port <G> is outside boundary.
+Warning: soft block <NM0> port <B> is outside boundary.
+Warning: soft block <NM1> port <S> is outside boundary.
+Warning: soft block <NM1> port <G> is outside boundary.
+Warning: Suppressing further warnings of above type.
+Info:    
+Info:    ================================================================================
+Info:    2026/11/02 17:31:37: Module Placer - Initial measures
+Info:    ================================================================================
+Info:    
+Info:                        overlap    boundary   blockDist   netLength  netLengthW
+Info:                        -------    --------   ---------   ---------  ----------
+Info:    initial              0.0885      0.5713       8.225     4138.81     1564.32
+Info:    
+Info:    ================================================================================
+Info:    2026/11/02 17:31:37: Module Placer - Initial measures - detailed
+Info:    ================================================================================
+Info:    
+Info:                        overlap    boundary   blockDist   netLength  netLengthW
+Info:                        -------    --------   ---------   ---------  ----------
+Info:    violations                2           5          15         n/a         n/a
+Info:    min                  0.0192           0           0     216.727      81.915
+Info:    max                  0.0693      0.1345       1.155     882.027     333.375
+Info:    average             0.04425   0.0476083    0.391667     591.258     223.475
+Info:    variance        0.000627503  0.00321686    0.107844     66332.2     9476.03
+Info:    deviation           0.02505   0.0567174    0.328396      257.55     97.3449
+Info:    total                0.0885      0.5713       8.225     4138.81     1564.32
+Info:    
+Info:                    softBlockAR
+Info:                    -----------
+Info:    violations              n/a
+Info:    min             0.000929688
+Info:    max             0.000929688
+Info:    average         0.000929688
+Info:    variance        1.05879e-22
+Info:    deviation       1.02898e-11
+Info:    total            0.00650781
+Info:    
+Info:    ================================================================================
+Info:    2026/11/02 17:31:37: Module Placer - Creating initial placement
+Info:    ================================================================================
+Info:    0% .. 
+Info:    10% .. 
+Info:    20% .. 
+Info:    30% .. 
+Info:    40% .. 
+Info:    50% .. 
+Info:    60% .. 
+Info:    70% .. 
+Info:    80% .. 
+Info:    90% .. 
+Info:    100%
+Info:    
+Info:                        overlap    boundary   blockDist   netLength  netLengthW
+Info:                        -------    --------   ---------   ---------  ----------
+Info:    solution   1         0.4998           0       9.465     1643.09      621.03
+Info:    solution   2         0.4998           0       9.465     1643.09      621.03
+Info:    solution   3         0.4998           0       9.465     1643.09      621.03
+Info:    
+Info:    ================================================================================
+Info:    2026/11/02 17:31:37: Module Placer - Improving placement
+Info:    ================================================================================
+Info:    0% .. 
+Info:    33% .. 
+Info:    66% .. 
+Info:    100%
+Info:    
+Info:                        overlap    boundary   blockDist   netLength  netLengthW
+Info:                        -------    --------   ---------   ---------  ----------
+Info:    solution   1         0.1265    0.002975       8.505     1834.62      693.42
+Info:    solution   2         0.1265    0.002975       8.505     1834.62      693.42
+Info:    solution   3         0.1265    0.002975       8.505     1834.62      693.42
+Info:    
+Info:    ================================================================================
+Info:    2026/11/02 17:31:37: Module Placer - Refining placement
+Info:    ================================================================================
+Info:    0% .. 
+Info:    33% .. 
+Info:    66% .. 
+Info:    100%
+Info:    
+Info:                        overlap    boundary   blockDist   netLength  netLengthW
+Info:                        -------    --------   ---------   ---------  ----------
+Info:    solution   1         0.1265    0.002975       8.505     1834.62      693.42
+Info:    solution   2         0.1265    0.002975       8.505     1834.62      693.42
+Info:    solution   3         0.1265    0.002975       8.505     1834.62      693.42
+Info:    
+Info:    ================================================================================
+Info:    2026/11/02 17:31:37: Module Placer - Final measures - detailed
+Info:    ================================================================================
+Info:    
+Info:    solution 1          overlap    boundary   blockDist   netLength  netLengthW
+Info:                        -------    --------   ---------   ---------  ----------
+Info:    violations                2           1          15         n/a         n/a
+Info:    min                  0.0572           0           0     216.727      81.915
+Info:    max                  0.0693    0.002975       1.155     796.345      300.99
+Info:    average             0.06325 0.000247917       0.405     502.216      189.82
+Info:    variance        3.66025e-05 6.76089e-07     0.11545     47786.7     6826.67
+Info:    deviation           0.00605 0.000822247    0.339779     218.602     82.6237
+Info:    total                0.1265    0.002975       8.505     3515.51     1328.74
+Info:    
+Info:    solution 1      softBlockAR
+Info:                    -----------
+Info:    violations              n/a
+Info:    min             0.000929688
+Info:    max             0.000929688
+Info:    average         0.000929688
+Info:    variance        1.05879e-22
+Info:    deviation       1.02898e-11
+Info:    total            0.00650781
+Info:    
+Info:    solution 2          overlap    boundary   blockDist   netLength  netLengthW
+Info:                        -------    --------   ---------   ---------  ----------
+Info:    violations                2           1          15         n/a         n/a
+Info:    min                  0.0572           0           0     216.727      81.915
+Info:    max                  0.0693    0.002975       1.155     796.345      300.99
+Info:    average             0.06325 0.000247917       0.405     502.216      189.82
+Info:    variance        3.66025e-05 6.76089e-07     0.11545     47786.7     6826.67
+Info:    deviation           0.00605 0.000822247    0.339779     218.602     82.6237
+Info:    total                0.1265    0.002975       8.505     3515.51     1328.74
+Info:    
+Info:    solution 2      softBlockAR
+Info:                    -----------
+Info:    violations              n/a
+Info:    min             0.000929688
+Info:    max             0.000929688
+Info:    average         0.000929688
+Info:    variance        1.05879e-22
+Info:    deviation       1.02898e-11
+Info:    total            0.00650781
+Info:    
+Info:    solution 3          overlap    boundary   blockDist   netLength  netLengthW
+Info:                        -------    --------   ---------   ---------  ----------
+Info:    violations                2           1          15         n/a         n/a
+Info:    min                  0.0572           0           0     216.727      81.915
+Info:    max                  0.0693    0.002975       1.155     796.345      300.99
+Info:    average             0.06325 0.000247917       0.405     502.216      189.82
+Info:    variance        3.66025e-05 6.76089e-07     0.11545     47786.7     6826.67
+Info:    deviation           0.00605 0.000822247    0.339779     218.602     82.6237
+Info:    total                0.1265    0.002975       8.505     3515.51     1328.74
+Info:    
+Info:    solution 3      softBlockAR
+Info:                    -----------
+Info:    violations              n/a
+Info:    min             0.000929688
+Info:    max             0.000929688
+Info:    average         0.000929688
+Info:    variance        1.05879e-22
+Info:    deviation       1.02898e-11
+Info:    total            0.00650781
+Info:    
+Info:    ================================================================================
+Info:    2026/11/02 17:31:37: Module Placer - Writing
+Info:    ================================================================================
+Info:    0% .. 
+Info:    33% .. 
+Info:    66% .. 
+Info:    100%
+Warning: New solutions have worse cost metrics than original placement.
+Info:    
+Info:    ================================================================================
+Info:    2026/11/02 17:31:37: Module Placer - Summary
+Info:    ================================================================================
+Warning: Non zero overlap, boundary, blockDist and netLengthW cost.
+Warning: <NM2> is outside core boundary.
+Warning: Min distance constraint between <PM0> and <PM2> is not satisfied.
+Warning: Min distance constraint between <PM0> and <PM1> is not satisfied.
+Warning: Min distance constraint between <PM0> and <NM0> is not satisfied.
+Warning: Min distance constraint between <PM0> and <NM3> is not satisfied.
+Warning: Min distance constraint between <PM0> and <NM1> is not satisfied.
+Warning: Suppressing further warnings of above type.
+Warning: IO terminal <A> and soft block <NM3> overlap.
+Warning: IO terminal <B> and soft block <NM0> overlap.
+Warning: IO terminal <Y> and soft block <PM0> overlap.
+Warning: soft block <NM0> and soft block <PM0> overlap.
+Warning: soft block <NM3> and soft block <PM2> overlap.
+Warning: Suppressing further warnings of above type.
+Warning: Costs suggest placement quality may not meet the desired level.For improving quality try changing the Cost Order
+Info:    
+Info:    cpu        =          0 seconds (0:00:00)
+Info:    warnings   =         15
+Info:    errors     =          0
+Info:    
+Info:    ================================================================================
+Info:    2026/11/02 17:31:37: Module Placer - Finish
+Info:    ================================================================================
+Info:    
+info:    ================================================================================
+info:    Soft Blocks Summary Starts
+info:    ================================================================================
+info:    ================================================================================
+info:    Soft Blocks Summary Ends
+info:    ================================================================================
