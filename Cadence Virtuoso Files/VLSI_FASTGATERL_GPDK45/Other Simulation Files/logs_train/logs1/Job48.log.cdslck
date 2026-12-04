@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      train
+HostName                       vlsi01.blr.amrita.edu
+ProcessIdentifier              3476246
+ProcessCreationTime_UTC        1793014363
+ProcessCreationTime_Readable   Mon Oct 26 17:02:43 2026 IST
+AppIdentifier                  Unknown Application
+OSType                         lnx86
+ReasonForPlacingEditLock       lock for simulation monitor log file
+FilePathUsedToEditLock         /home/train/VLSI_FASTGATERL_GPDK45/logs_train/logs1/Job48.log
+TimeEditLocked                 Mon Oct 26 17:02:43 2026 IST

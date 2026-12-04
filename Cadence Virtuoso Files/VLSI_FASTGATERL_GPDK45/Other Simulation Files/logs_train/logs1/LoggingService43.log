@@ -1,0 +1,3 @@
+[Logging Service: 43]
+[2026-10-26 16:56:24.741 +0530] [INFO] [cadence.virtuoso.ade.loggingservice] - HistoryRecorderManager init {"dbBasePath": "/home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/10_NOR_BAR_test_DC/maestro/results/maestro"}
+[2026-10-26 16:56:24.741 +0530] [PROCESS] [cadence.virtuoso.ade.loggingservice] - Logging Service has successfully started. Waiting for incoming messages ... {"hostname": "vlsi01.blr.amrita.edu", "processid": 3444687, "logfile": "/home/train/VLSI_FASTGATERL_GPDK45/logs_train/logs1/LoggingService43.log"}
