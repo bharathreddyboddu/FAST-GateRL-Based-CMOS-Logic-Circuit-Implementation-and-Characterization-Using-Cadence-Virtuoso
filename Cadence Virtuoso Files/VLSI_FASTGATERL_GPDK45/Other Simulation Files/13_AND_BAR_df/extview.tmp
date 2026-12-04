@@ -1,0 +1,184 @@
+*
+*
+*
+*                       LINUX           Wed Nov 11 19:24:22 2026
+*
+*
+*
+*  PROGRAM  advgen
+*
+*  Name           : advgen - Quantus - (64-bit)
+*  Version        : 21.2.2-p045
+*  Build Date     : Fri Sep 23 10:27:37 PDT 2022
+*
+*  HSPICE LIBRARY
+*
+*!LENGTH_UNITS METERS
+*
+*
+*
+
+*
+.SUBCKT 13_AND_BAR VDD GND A B y_bar
+*
+*
+*  caps2d version: 10
+*
+*
+*       TRANSISTOR CARDS
+*
+*
+MavD2_1	avC6#5	A#4	GND#2	GND#4	nmos1v#20ivpcell#20gpdk045
++ L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ scc=0.000165293 scb=0.0115759 sca=11.1426 sb=1.4e-07 sa=1.4e-07
+MavD2_2	y_bar#5	B#1	avC6#3	GND#4	nmos1v#20ivpcell#20gpdk045
++ L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ scc=0.000103151 scb=0.00626691 sca=6.99229 sb=1.4e-07 sa=1.4e-07
+MavD10_1	avC6	A#1	VDD#9	VDD#6	pmos1v#20ivpcell#20gpdk045
++ L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ scc=0.00473742 scb=0.0490389 sca=43.8837 sb=1.4e-07 sa=1.4e-07
+MavD10_2	y_bar#1	B#3	VDD#7	VDD#6
++ pmos1v#20ivpcell#20gpdk045	L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ scc=0.00416142 scb=0.0403621 sca=36.1819 sb=1.4e-07 sa=1.4e-07
+MavD10_3	y_bar#7	A#5	avC6#7	VDD#6
++ pmos1v#20ivpcell#20gpdk045	L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ scc=0.00420263 scb=0.0489133 sca=41.5391 sb=1.4e-07 sa=1.4e-07
+*
+*
+*       RESISTOR AND CAP/DIODE CARDS
+*
+Rj1	avC6#2	avC6#10	0.574045	$metal2_conn	$W=1e-07
++ $X=0.525 $Y=1.4825
+Rj2	avC6#10	avC6#6	0.703844	$metal2_conn	$W=1e-07
++ $X=0.525 $Y=1.205
+Rj3	avC6#10	avC6#8	1.295507	$metal2_conn	$W=9e-08
++ $X=1.4275 $Y=1.715
+Rj4	y_bar#6	y_bar#2	1.716901	$metal2_conn
++ $W=9e-08	$X=1.675 $Y=1.535
+Rk1	avC6	avC6#2	62.342178	$metal1_conn	$W=9e-08
++ $X=0.525 $Y=1.835
+Rk2	B	B#4	45.205639	$metal1_conn	$W=9.65e-08
++ $X=1.128 $Y=1.025
+Rk3	y_bar#1	y_bar#2	62.358360	$metal1_conn
++ $W=9e-08	$X=1.35 $Y=1.8325
+Rk4	avC6#3	avC6#4	75.875237	$metal1_conn	$W=8e-08
++ $X=1.48 $Y=0.605
+Rk5	avC6#4	avC6#5	75.234901	$metal1_conn	$W=9e-08
++ $X=0.525 $Y=0.615
+Rk6	avC6#4	avC6#6	0.147638	$metal1_conn	$W=1e-07
++ $X=0.525 $Y=0.875
+Rk7	A#3	A	45.267731	$metal1_conn	$W=9e-08
++ $X=0.235 $Y=1.6225
+Rk8	A	A#6	46.675121	$metal1_conn	$W=9e-08
++ $X=0.03 $Y=1.5225
+Rk9	avC6#7	avC6#8	62.494652	$metal1_conn	$W=8e-08
++ $X=2.24 $Y=1.905
+Rk10	y_bar	y_bar#3	0.152741	$metal1_conn	$W=1e-07
++ $X=2.5895 $Y=0.87
+Rk11	y_bar#3	y_bar#4	0.098627	$metal1_conn
++ $W=1e-07	$X=2.445 $Y=0.93
+Rk12	y_bar#4	y_bar#5	75.875267	$metal1_conn
++ $W=9e-08	$X=2.065 $Y=0.99
+Rk13	y_bar#3	y_bar#6	0.385075	$metal1_conn
++ $W=1e-07	$X=2.445 $Y=0.8025
+Rk14	y_bar#4	y_bar#7	62.755333	$metal1_conn
++ $W=9e-08	$X=2.445 $Y=1.5425
+Rk16	VDD#2	VDD	0.405060	$metal1_conn	$W=1e-07
++ $X=1.5915 $Y=2.685
+Rk17	VDD	VDD#3	0.222510	$metal1_conn	$W=1e-07
++ $X=1.2705 $Y=2.685
+Rk18	VDD#3	VDD#4	0.600396	$metal1_conn	$W=1e-07
++ $X=0.6625 $Y=2.685
+Rk20	VDD#2	VDD#6	37.648712	$metal1_conn	$W=2.35e-07
++ $X=1.9325 $Y=2.39
+Rk21	VDD#3	VDD#8	0.175551	$metal1_conn	$W=2e-07
++ $X=1.075 $Y=2.3875
+Rk22	VDD#8	VDD#6	75.000000	$metal1_conn	$W=2e-07
++ $X=1.075 $Y=2.09
+Rk23	VDD#4	VDD#10	0.178655	$metal1_conn	$W=2e-07
++ $X=0.25 $Y=2.3825
+Rk24	VDD#10	VDD#6	75.000000	$metal1_conn	$W=2e-07
++ $X=0.25 $Y=2.08
+Rk25	VDD#7	VDD#8	62.000000	$metal1_conn	$W=2e-07
++ $X=1.145 $Y=2.09
+Rk26	VDD#9	VDD#10	62.000000	$metal1_conn	$W=2e-07
++ $X=0.32 $Y=2.08
+Rk27	GND	GND#1	0.165524	$metal1_conn	$W=1e-07
++ $X=1.328 $Y=0.03
+Rk28	GND#1	GND#3	0.744378	$metal1_conn	$W=1e-07
++ $X=0.7025 $Y=0.03
+Rk29	GND#3	GND#4	62.000000	$metal1_conn	$W=2e-07
++ $X=0.25 $Y=0.445
+Rk30	GND#1	GND#4	31.096973	$metal1_conn	$W=2.35e-07
++ $X=1.1725 $Y=0.2275
+Rk31	GND#2	GND#3	75.000000	$metal1_conn	$W=1e-07
++ $X=0.32 $Y=0.445
+Rl1	A#1	A#2	281.925842	$poly_conn	$W=3.9e-08
++ $X=0.4225 $Y=1.663
+Rl2	A#2	A#3	136.944260	$poly_conn	$W=3.9e-08
++ $X=0.3275 $Y=1.2825
+Rl3	A#2	A#4	297.310455	$poly_conn	$W=3.9e-08
++ $X=0.4225 $Y=0.8825
+Rl4	B#1	B#2	205.002762	$poly_conn	$W=3.9e-08
++ $X=1.5825 $Y=0.742
+Rl5	B#2	B#3	496.876129	$poly_conn	$W=3.9e-08
++ $X=1.5825 $Y=1.2025
+Rl6	B#2	B#4	87.375862	$poly_conn	$W=3.9e-08
++ $X=1.455 $Y=1.0225
+Rl7	A#5	A#6	309.592560	$poly_conn	$W=3.9e-08
++ $X=2.3425 $Y=1.6505
+*
+*       CAPACITOR CARDS
+*
+*
+C1	VDD	GND	8.48568e-18	$cmodel	$X=1.5425 $Y=2.192
+C2	A	GND	1.11703e-16	$cmodel	$X=1.0505 $Y=0.7605
+C3	B	GND	3.56776e-17	$cmodel	$X=1.1485 $Y=0.916
+C4	y_bar	GND	1.79899e-17	$cmodel	$X=2.603 $Y=0.791
+C5	avC6	GND	4.11908e-17	$cmodel	$X=0.963 $Y=1.445
+C6	A#5	GND	5.62825e-17	$cmodel	$X=2.266 $Y=1.4835
+C7	B#3	GND	6.96291e-17	$cmodel	$X=1.4885 $Y=1.276
+C8	A#1	GND	5.12784e-17	$cmodel	$X=0.8005 $Y=1.4985
+C9	B#1	GND	4.57443e-17	$cmodel	$X=1.673 $Y=0.4065
+C10	A#4	GND	5.43921e-17	$cmodel	$X=0.811 $Y=0.449
+C11	A#6	GND	2.18956e-16	$cmodel	$X=1.98 $Y=0.5895
+C12	B#4	GND	6.42374e-17	$cmodel	$X=1.466 $Y=0.748
+C13	A#3	GND	4.46505e-17	$cmodel	$X=0.7685 $Y=1.083
+C14	y_bar#6	GND	4.99218e-17	$cmodel
++ $X=2.0535 $Y=0.4605
+C15	avC6#8	GND	1.87361e-16	$cmodel	$X=1.916 $Y=0.802
+C16	y_bar#2	GND	1.70071e-16	$cmodel
++ $X=1.7835 $Y=0.7755
+C17	avC6#2	GND	5.7054e-17	$cmodel	$X=0.9595 $Y=1.151
+C18	avC6#6	GND	3.31072e-17	$cmodel	$X=0.9715 $Y=0.7255
+C19	VDD#6	GND	9.4781e-16	$cmodel	$X=2.031 $Y=0.029
+C20	y_bar#7	GND	8.66766e-17	$cmodel
++ $X=2.281 $Y=1.2165
+C21	avC6#7	GND	6.40533e-17	$cmodel	$X=2.1755 $Y=1.3825
+C22	y_bar#1	GND	4.16268e-17	$cmodel
++ $X=1.549 $Y=1.4405
+C23	y_bar#5	GND	9.7523e-17	$cmodel
++ $X=1.8285 $Y=0.334
+C24	avC6#3	GND	1.20717e-16	$cmodel	$X=1.715 $Y=0.305
+C25	avC6#5	GND	3.3153e-17	$cmodel	$X=0.922 $Y=0.354
+C26	avC6#4	GND	7.4008e-17	$cmodel	$X=1.2985 $Y=0.4985
+C27	y_bar#3	GND	2.65726e-17	$cmodel
++ $X=2.338 $Y=0.6135
+C28	y_bar#4	GND	9.52904e-17	$cmodel
++ $X=2.253 $Y=0.6765
+C29	VDD#2	GND	1.66453e-17	$cmodel	$X=2.084 $Y=0.6615
+C30	VDD#3	GND	4.6318e-18	$cmodel	$X=1.5675 $Y=1.2505
+C31	VDD#4	GND	1.03055e-17	$cmodel	$X=1.181 $Y=1.1945
+C32	A#2	GND	5.69705e-17	$cmodel	$X=0.913 $Y=0.851
+C33	B#2	GND	8.40395e-17	$cmodel	$X=1.644 $Y=0.8785
+C34	avC6#10	GND	6.52889e-17	$cmodel
++ $X=1.416 $Y=0.689
+*
+*
+.ENDS 13_AND_BAR
+*
