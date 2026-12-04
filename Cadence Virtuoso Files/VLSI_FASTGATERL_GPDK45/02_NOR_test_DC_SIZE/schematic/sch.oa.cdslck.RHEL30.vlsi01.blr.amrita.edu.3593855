@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      train
+HostName                       vlsi01.blr.amrita.edu
+ProcessIdentifier              3593855
+ProcessCreationTime_UTC        1793015727
+ProcessCreationTime_Readable   Mon Oct 26 17:25:27 2026 IST
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/02_NOR_test_DC_SIZE/schematic/sch.oa.cdslck.dirlck
+TimeEditLocked                 Mon Oct 26 17:25:39 2026 IST
