@@ -1,0 +1,3 @@
+projectDir = '"~/simulation"
+designInfo = '("VLSI_FASTGATERL_GPDK45" "16_XOR_B_test_SIZING" "schematic" "spectre")
+descriptionText = "None"
