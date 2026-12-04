@@ -1,0 +1,67 @@
+********************************************************************************
+Product   : Virtuoso(R) XStream Out
+Program   : @(#)$CDS: strmout version 6.1.8-64b 11/15/2022 19:27 (cpgbld01) $
+          : sub-version  IC6.1.8-64b.500.29 
+Started at: 03-Nov-2026  00:12:06
+User Name : train
+Host Name : vlsi07.blr.amrita.edu
+Directory : /home/train/VLSI_FASTGATERL_GPDK45
+CADENCE Design Systems, Inc.
+********************************************************************************
+Info: Cellview Rev Num:99,  Tech Rev Num:59
+
+INFO (XSTRM-217): Reading the layer map file, /home/install/FOUNDRY/analog/45nm/gpdk045/gpdk045.layermap
+INFO (XSTRM-162): You have not used the '-viaMap' option. If the OpenAccess design has native oaVia instances, use the '-viaMap' option for preserving oaVia instances in a XStream Out - XStream In round trip. Using the '-viaMap' option improves performance and VM usage of applications using the Streamed-In design.
+
+Summary of Options :
+library                                 VLSI_FASTGATERL_GPDK45
+strmFile                                /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/03_AND01/03_AND01.gds
+topCell                                 03_AND01
+view                                    layout
+runDir                                  /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/03_AND01
+logFile                                 /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/03_AND01/PIPO1.LOG
+techLib                                 gpdk045
+hierDepth                               32
+maxVertices                             2048
+layerMap                                /home/install/FOUNDRY/analog/45nm/gpdk045/gpdk045.layermap
+userSkillFile                           /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/03_AND01/strmout.il
+labelDepth                              32
+case                                    Preserve
+convertDot                              node
+
+INFO (XSTRM-223): 1. Translating stdVia gpdk045/M1_PO/layout as STRUCTURE M1_PO_CDNS_1.
+INFO (XSTRM-223): 2. Translating stdVia gpdk045/M2_M1/layout as STRUCTURE M2_M1_CDNS_2.
+INFO (XSTRM-223): 3. Translating cellView gpdk045/nmos1v/layout as STRUCTURE nmos1v_CDNS_3.
+INFO (XSTRM-223): 4. Translating cellView gpdk045/nmos1v/layout as STRUCTURE nmos1v_CDNS_4.
+INFO (XSTRM-223): 5. Translating cellView gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_5.
+INFO (XSTRM-223): 6. Translating cellView gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_6.
+INFO (XSTRM-223): 7. Translating cellView VLSI_FASTGATERL_GPDK45/03_AND01/layout as STRUCTURE 03_AND01.
+INFO (XSTRM-317): The 'VLSI_FASTGATERL_GPDK45/03_AND01/layout' has a pathSeg with diagonal orientation, or end style as custom or chamfer at (1465, 3230). This pathSeg will be translated as a boundary record in the GDS file during XStream Out.
+
+Summary of Objects Translated:
+	Scalar Instances:                       5
+	Array Instances:                        0
+	Polygons:                               0
+	Paths:                                  0
+	Rectangles:                             88
+	Lines:                                  0
+	Arcs:                                   0
+	Donuts:                                 0
+	Dots:                                   0
+	Ellipses:                               0
+	Boundaries:                             0
+	Area Blockages:                         0
+	Layer Blockages:                        0
+	Area Halos:                             0
+	Markers:                                0
+	Rows:                                   0
+	Standard Vias                           9
+	Custom Vias:                            0
+	CdsGen Vias:                            0
+	Pathsegs:                               55
+	Text:                                   0
+	TextDisplay:                            0
+	Cells:                                  7
+
+Elapsed Time: 2.0s   User Time: 0.1s   CPU Time: 0.0s   Peak VM: 5496KB
+INFO (XSTRM-234): Translation completed. '0' error(s) and '0' warning(s) found.
