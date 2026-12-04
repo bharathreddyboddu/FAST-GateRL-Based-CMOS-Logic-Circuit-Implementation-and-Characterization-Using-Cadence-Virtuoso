@@ -1,0 +1,12 @@
+
+***** Begin Label Report *****
+
+ Label in cell '08_XOR layout VLSI_FASTGATERL_GPDK45':
+  info: Assign pin label "VSS" at (1.9300, 0.0300) to layer `metal1_conn'.
+  info: Assign pin label "A" at (0.0300, 2.1800) to layer `metal1_conn'.
+  info: Assign pin label "B" at (0.0300, 2.9350) to layer `metal1_conn'.
+  info: Assign pin label "VDD" at (1.9300, 3.7500) to layer `metal1_conn'.
+  info: Assign pin label "Y" at (3.8100, 1.9200) to layer `metal1_conn'.
+
+***** End of Label Report *****
+
