@@ -1,0 +1,24 @@
+# SVDB: Layout Netlist Names (lnn)
+# SVDB: Layout Primary 13_AND_BAR
+% M1_PO_CDNS_1 1
+% M2_M1_CDNS_2 1
+% nmos1v_CDNS_3 4
+1 B_tapLeft
+2 S_source_0
+3 D_drain_1
+% nmos1v_CDNS_4 3
+1 B
+2 D_drain_1
+% pmos1v_CDNS_5 5
+1 B_tapLeft
+2 S_source_0
+3 D_drain_1
+% pmos1v_CDNS_6 4
+1 B
+2 D_drain_1
+% 13_AND_BAR 5
+1 A
+2 B
+4 y_bar
+5 GND
+6 VDD

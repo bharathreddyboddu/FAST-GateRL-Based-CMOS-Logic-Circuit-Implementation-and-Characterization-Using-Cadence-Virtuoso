@@ -1,0 +1,17 @@
+
+/home/install/PVS222/tools.lnx86/pvs/bin/64bit/edbToEcdb Output Summary
+========================================================================
+
+Delete EDB      : N
+EDB Library dir : 13_AND_BAR_81991.db
+ECDB dir        : ./
+Top Cell        : 13_AND_BAR
+CDL netlist     : /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/13_AND_BAR/svdb/13_AND_BAR.net
+Layer map file  : /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/13_AND_BAR/svdb/13_AND_BAR.ecdbmap
+Text map file   : /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/13_AND_BAR/svdb/13_AND_BAR.ports
+Dependency map  : 13_AND_BAR.lmap.perc
+Lvs file        : /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/13_AND_BAR/svdb/13_AND_BAR.lvsfile
+Float net file  : .13_AND_BAR.info.softchk
+threads         : 32
+debug           : 0
+Source Library  : 13_AND_BAR_81991

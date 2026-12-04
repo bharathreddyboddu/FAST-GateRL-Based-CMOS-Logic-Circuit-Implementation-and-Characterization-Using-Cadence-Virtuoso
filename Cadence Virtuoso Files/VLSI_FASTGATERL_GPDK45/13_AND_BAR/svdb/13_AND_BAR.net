@@ -1,0 +1,78 @@
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* CDL Netlist:                                              *
+*                                                           *
+* Cell Name  : 13_AND_BAR                                   *
+* Netlisted  : Wed Nov 11 19:41:55 2026                     *
+* PVS Version: 22.20-p031 Thu Nov 17 19:06:38 PST 2022      *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+*.LDD
+*.DEVTMPLT 0 MN(g45n1svt) _nmos1v ndiff_conn(D) poly_conn(G) ndiff_conn(S) psubstrate(B)
+*.DEVTMPLT 1 MP(g45p1svt) _pmos1v pdiff_conn(D) poly_conn(G) pdiff_conn(S) nwell_conn(B)
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: M1_PO_CDNS_1                                    *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt M1_PO_CDNS_1 1
+** N=1 EP=1 FDC=0
+.ends M1_PO_CDNS_1
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: M2_M1_CDNS_2                                    *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt M2_M1_CDNS_2 1
+** N=1 EP=1 FDC=0
+.ends M2_M1_CDNS_2
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: nmos1v_CDNS_3                                   *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt nmos1v_CDNS_3 B_tapLeft S_source_0 D_drain_1 4
+** N=4 EP=4 FDC=1
+M0 D_drain_1 4 S_source_0 B_tapLeft g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=3.69959 scb=0.00013007 scc=4.39142e-09 $X=0 $Y=0 $dt=0
+.ends nmos1v_CDNS_3
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: nmos1v_CDNS_4                                   *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt nmos1v_CDNS_4 B D_drain_1 3
+** N=3 EP=3 FDC=1
+M0 D_drain_1 3 B B g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=3.69959 scb=0.00013007 scc=4.39142e-09 $X=0 $Y=0 $dt=0
+.ends nmos1v_CDNS_4
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: pmos1v_CDNS_5                                   *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt pmos1v_CDNS_5 B_tapLeft S_source_0 D_drain_1 4 5
+** N=5 EP=5 FDC=1
+M0 D_drain_1 4 S_source_0 B_tapLeft g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=42.3074 scb=0.0489506 scc=0.00420263 $X=0 $Y=0 $dt=1
+.ends pmos1v_CDNS_5
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: pmos1v_CDNS_6                                   *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt pmos1v_CDNS_6 B D_drain_1 3 4
+*.DEVICECLIMB
+** N=4 EP=4 FDC=0
+.ends pmos1v_CDNS_6
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: 13_AND_BAR                                      *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt 13_AND_BAR A B GND VDD y_bar
+** N=6 EP=5 FDC=5
+X0 A M1_PO_CDNS_1 $T=470 3060 0 0 $X=370 $Y=2940
+X1 B M1_PO_CDNS_1 $T=2600 2050 0 0 $X=2500 $Y=1930
+X2 A M1_PO_CDNS_1 $T=4370 2660 0 0 $X=4270 $Y=2540
+X3 3 M2_M1_CDNS_2 $T=1050 2000 0 0 $X=970 $Y=1870
+X4 3 M2_M1_CDNS_2 $T=1050 3110 0 0 $X=970 $Y=2980
+X5 y_bar M2_M1_CDNS_2 $T=2700 3080 0 0 $X=2620 $Y=2950
+X6 3 M2_M1_CDNS_2 $T=3780 3440 0 0 $X=3700 $Y=3310
+X7 y_bar M2_M1_CDNS_2 $T=4000 1470 0 0 $X=3920 $Y=1340
+X8 GND 3 y_bar B nmos1v_CDNS_3 $T=3120 730 0 0 $X=2030 $Y=530
+X9 GND 3 A nmos1v_CDNS_4 $T=800 770 0 0 $X=220 $Y=570
+X10 VDD 3 y_bar A GND pmos1v_CDNS_5 $T=4640 4070 0 0 $X=3450 $Y=3870
+X11 VDD 3 A GND pmos1v_CDNS_6 $T=800 4040 0 0 $X=120 $Y=3840
+X12 VDD y_bar B GND pmos1v_CDNS_6 $T=2450 4060 0 0 $X=1770 $Y=3860
+M0 3 A VDD VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=44.6512 scb=0.0490762 scc=0.00473742 $X=800 $Y=4040 $dt=1
+M1 y_bar B VDD VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=36.9484 scb=0.0404292 scc=0.00416142 $X=2450 $Y=4060 $dt=1
+.ends 13_AND_BAR

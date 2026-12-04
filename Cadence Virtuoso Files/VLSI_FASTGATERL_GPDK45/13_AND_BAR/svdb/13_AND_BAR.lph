@@ -1,0 +1,16 @@
+# Placement Hierarchy File (lph)
+# 
+# 
+# 
+% pmos1v_CDNS_5 5
+M0 M 4
+% nmos1v_CDNS_4 3
+M0 M 4
+% nmos1v_CDNS_3 4
+M0 M 4
+% 13_AND_BAR 5
+X8 nmos1v_CDNS_3 4
+X9 nmos1v_CDNS_4 3
+X10 pmos1v_CDNS_5 5
+M0 M 4
+M1 M 4

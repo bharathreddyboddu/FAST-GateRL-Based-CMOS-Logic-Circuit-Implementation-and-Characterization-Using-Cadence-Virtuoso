@@ -1,0 +1,37 @@
+************************************************************************
+* auCdl Netlist:
+* 
+* Library Name:  VLSI_FASTGATERL_GPDK45
+* Top Cell Name: 13_AND_BAR
+* View Name:     schematic
+* Netlisted on:  Nov 11 19:41:45 2026
+************************************************************************
+
+*.BIPOLAR
+*.RESI = 2000 
+*.RESVAL
+*.CAPVAL
+*.DIOPERI
+*.DIOAREA
+*.EQUATION
+*.SCALE METER
+*.MEGA
+.PARAM
+
+
+
+************************************************************************
+* Library Name: VLSI_FASTGATERL_GPDK45
+* Cell Name:    13_AND_BAR
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT 13_AND_BAR A B GND VDD y_bar
+*.PININFO A:I B:I GND:I VDD:I y_bar:O
+MNM1 net1 A GND GND g45n1svt m=1 l=45n w=120n
+MNM0 y_bar B net1 GND g45n1svt m=1 l=45n w=120n
+MPM2 y_bar A net1 VDD g45p1svt m=1 l=45n w=120n
+MPM1 y_bar B VDD VDD g45p1svt m=1 l=45n w=120n
+MPM0 net1 A VDD VDD g45p1svt m=1 l=45n w=120n
+.ENDS
+

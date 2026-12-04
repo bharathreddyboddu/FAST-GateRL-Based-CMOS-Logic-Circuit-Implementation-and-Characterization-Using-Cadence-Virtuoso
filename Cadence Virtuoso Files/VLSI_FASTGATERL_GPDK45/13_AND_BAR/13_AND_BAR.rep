@@ -1,0 +1,47 @@
+			*****************************************************
+			**                                                 **
+			**                L V S  R E P O R T               **
+			**                                                 **
+			*****************************************************
+
+
+Report File Name         : 13_AND_BAR.rep
+ERC Summary File         : 13_AND_BAR.sum
+LVS Comparison Report    : 13_AND_BAR.rep.cls
+LVS Softchk Report       : 13_AND_BAR.softchk
+Layout Name              : /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/13_AND_BAR/13_AND_BAR.gds ("13_AND_BAR")
+User Name                : train
+Creation Time            : Wed Nov 11 19:41:55 2026
+Current directory        : /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/13_AND_BAR
+PVS Version              : 22.20-p031 Thu Nov 17 19:06:38 PST 2022
+
+
+			*****************************************************
+			**                                                 **
+			**            D E V E X T  R E P O R T             **
+			**                                                 **
+			*****************************************************
+
+
+    LVS_SOFTCHK psubstrate -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK nwell_conn -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK Nburied -TYPE CONTACT   Total Result        0 (       0)
+
+Warnings and errors of connectivity for cell "nmos1v_CDNS_4"
+------------------------------------------------------------
+
+[WARN] Different labels for net 1, it is assigned to "B":
+    [1] Label "B" on layer 1064(metal1_conn_text) at (-0.150, 0.060)
+    [2] Label "S_source_0" on layer 1064(metal1_conn_text) at (-0.150, 0.060)
+
+
+Warnings and errors of connectivity for cell "pmos1v_CDNS_6"
+------------------------------------------------------------
+
+[WARN] Different labels for net 1, it is assigned to "B":
+    [1] Label "B" on layer 1064(metal1_conn_text) at (-0.150, 0.060)
+    [2] Label "B" on layer 10645(nwell_conn_text) at (-0.048, 0.060)
+    [3] Label "B" on layer 10765(nwell_label) at (-0.048, 0.060)
+    [4] Label "B" on layer 10875(nwell_pin) at (-0.048, 0.060)
+    [5] Label "S_source_0" on layer 1064(metal1_conn_text) at (-0.150, 0.060)
+
