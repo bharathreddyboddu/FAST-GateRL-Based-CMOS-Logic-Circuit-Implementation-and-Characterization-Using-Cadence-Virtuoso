@@ -1,0 +1,82 @@
+# This PVS File Index Registry was created automatically
+# Do not attempt to modify this file as any change may lead
+# to PVS Debug Environment malfunction.
+# 
+"Run Directory" internal none /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA
+"Current Directory" internal none /home/train/VLSI_FASTGATERL_GPDK45
+"Cadence Directory" internal none /home/train/VLSI_FASTGATERL_GPDK45/.cadence/
+"Job Signature" internal none IPVS_1793617020_5839
+"PVS Job Mode" internal none lvs
+"GUI Flow" internal none virtuoso6
+"GUI Preset" internal none /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/.preset.autosave
+"Technology Name" internal none "gpdk045_pvs"
+"Technology RuleSet" internal none "default"
+"Technology Mapping File" internal none /home/install/FOUNDRY/analog/45nm/pvtech.lib
+"Technology Rule File" internal none /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/.technology.rul
+"PVS Version" internal none 22.20-p031
+"Binary Name" internal none pvsgui
+"PVS Build Date" internal none "Thu Nov 17 19:06:38 PST 2022"
+"PVS Job Time" internal none 1793617023
+"DFII version" internal none 6.1.8.0
+"Rule File" input text /home/train/VLSI_FASTGATERL_GPDK45/my.rul
+"Rule File" input text /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/.technology.rul
+"Layout Scale" internal none 0.0005
+"Layout TechLib" internal none gpdk045
+"Layout Library Name" internal none VLSI_FASTGATERL_GPDK45
+"Layout Cell Name" internal none 06_INVA
+"Layout View Name" internal none layout
+"Layout ConvertPin" internal text geometryAndText
+"Layout HierDepth" internal none 32
+"Layout MaxVertices" internal none 2048
+"Layout Top Cell" internal none 06_INVA
+"Layout GDSII" input none /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/06_INVA.gds
+"Intermediate GDSII File" output none /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/06_INVA.gds
+"Intermediate GDSII File creation Errors" output none /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/PIPO1.LOG
+"Intermediate OASIS File creation Errors" output none /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/PIPO1.LOG
+"Layout ReplaceBusBitChar" input none nil
+"Layout NoConvertHalfWidthPath" input none nil
+"Schematic Library Name" internal none VLSI_FASTGATERL_GPDK45
+"Schematic Cell Name" internal none 06_INVA
+"Schematic View Name" internal none schematic
+"Schematic Top Cell" internal none 06_INVA
+"Schematic Netlist" output text /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/06_INVA.cdl
+"Extracted Spice File" output text /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/06_INVA.spi
+"Quantus QRC Data" internal none ENABLED
+"Do not check rules files before run" internal none ENABLED
+"Control File" input text /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/pvslvsctl
+"CDL Out Stop List" internal text auCdl
+"CDL Out View List" internal text auCdl schematic
+"CDL Out Display Pin Information" internal none ENABLED
+"PVS Job Log" log text /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/pvsuilvs.log
+"PIPO Setup File I" internal text /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/pipo1.setup
+"PIPO Log I" log text /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/PIPO1.LOG
+"PIPO Output I" internal text /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/PIPO1.OUT
+"SI Setup File" internal text /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/si.env
+"SI Log" log text /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/SI.LOG
+"SI Output" log text /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/SI.OUT
+"SI OSS Directory" internal none /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/
+"Simulator Mode" internal none auCdl
+"Input Layout" input none OA: VLSI_FASTGATERL_GPDK45 06_INVA layout
+"Input Schematic" input none OA: VLSI_FASTGATERL_GPDK45 06_INVA schematic
+"Output Layout Cellmap I" internal text /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/lay_cellMap.txt
+"Binary Name" internal none pvsvirt
+"Comparison Report" output cls /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/06_INVA.rep.cls
+"Extraction Report" output erc /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/06_INVA.rep
+"Mask SVDB Directory" internal none /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/svdb
+"QRC Top Cell" internal none 06_INVA
+"LVS Report Options" internal none -none
+"SCONNECT RDB" output rdb /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/06_INVA.softchk
+"ERC Summary" output text /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/06_INVA.sum
+"Extraction Result" internal none WARNINGS
+"ERC Result" internal none EMPTY
+"UI Data" internal none ENABLED
+"PVS Mode Info" internal none KMINKKKMNIEANIBMNHFIENIICEDACOCP
+"Report MaxResults" internal none 1000
+"Binary Name" internal none pvs
+"Schematic Netlist" input text /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/netlist
+"Comparison Result" internal none MATCH
+"LVS Run Name" internal none 06_INVA.rep
+"PVS Version" internal none 22.20-p031
+"Binary Name" internal none pvsnvn
+"PVS Build Date" internal none "Thu Nov 17 19:06:38 PST 2022"
+"PVS Job Time" internal none 1793617046

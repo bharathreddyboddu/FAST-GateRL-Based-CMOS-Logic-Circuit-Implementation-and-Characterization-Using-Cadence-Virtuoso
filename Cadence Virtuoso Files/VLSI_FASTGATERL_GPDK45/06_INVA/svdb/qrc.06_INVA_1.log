@@ -1,0 +1,13 @@
+
+
+  Cadence Quantus Extraction - 64-bit Parasitic Extractor - Version
+21.2.2-p045 Fri Sep 23 10:56:50 PDT 2022
+---------------------------------------------------------------------------------------------------------------
+                                  Copyright 2022 Cadence Design Systems,
+Inc.
+
+ERROR (LBRCXM-522): File '/home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/svdb/06_INVA_1.lvsfile' does not exist
+
+ERROR (LBRCXM-709): *****  Quantus terminated abnormally  *****
+
+

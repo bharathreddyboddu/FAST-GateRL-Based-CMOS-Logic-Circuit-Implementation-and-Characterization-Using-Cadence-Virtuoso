@@ -1,0 +1,53 @@
+avParameters(
+	?cellName "06_INVA_1"
+	?viewName "layout"
+	?inputLayout ( "DFII" "VLSI_FASTGATERL_GPDK45" )
+	?cdslib "/home/train/VLSI_FASTGATERL_GPDK45/cds.lib"
+	?workingDirectory "/home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/svdb"
+	?techRuleSet ( "rcx_typical" )
+	?techLib "/home/install/FOUNDRY/analog/45nm/pvtech.lib"
+	?technology "gpdk045_pvs"
+
+)
+rcxParameters(
+	?capCouplingFactor 1.0
+	?capGround "VSS"
+	?mFactorR "infinite"
+	?arrayViasSpacing "auto"
+	?maxFractureLength "infinite"
+	?fractureLengthUnits "MICRONS"
+	?maxMergedViaSize "auto"
+	?netNameSpace "layout"
+	?mergeParallelR nil
+	?minR 0.001
+	?pvsRunDir "/home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/svdb"
+	?pvsPrimary "06_INVA_1"
+	?lvsSource "pvs"
+	?capacitor "pcapacitor"
+	?capPropName "c"
+	?cdloutRunDir ( "/home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA" )
+	?deviceFingerDelimiter "@"
+	?checkCellView nil
+	?capModels "no"
+	?parasiticCapModels "comment"
+	?parasiticResModels "comment"
+	?parasiticResWidth t
+	?resModels "no"
+	?resistor "presistor"
+	?resPropName "r"
+	?transferNetExpression t
+	?outputFormat "dfii"
+	?lvsExtractedCellView nil
+	?extractedView "av_extracted"
+	?runName "06_INVA_1"
+	?tempdir "/home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/svdb/06_INVA_1/rcx_temp"
+	?rcxSetupDir ( "/home/install/FOUNDRY/analog/45nm/pvs/../qrc/typical" )
+	?temperature ( 25.0 )
+	?type "full"
+	?extract "both"
+	?capExtractMode "decoupled"
+
+)
+(avRCX)
+
+

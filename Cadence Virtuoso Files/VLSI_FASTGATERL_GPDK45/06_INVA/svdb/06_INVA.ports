@@ -1,0 +1,6 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary 06_INVA
+A 3 A 60 1120 metal1_conn
+Y 1 Y 2170 1120 metal1_conn
+VDD 4 VDD 1115 2170 metal1_conn
+VSS 2 VSS 1115 60 metal1_conn

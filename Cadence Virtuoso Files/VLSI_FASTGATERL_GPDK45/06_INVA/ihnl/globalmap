@@ -1,0 +1,8 @@
+CADENCE IHNL11140
+$model
+VLSI_FASTGATERL_GPDK45/06_INVA/schematic 06_INVA
+$endmodel
+$net
+$endnet
+$param
+$endparam

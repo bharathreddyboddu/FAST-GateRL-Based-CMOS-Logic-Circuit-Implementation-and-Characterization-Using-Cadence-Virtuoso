@@ -1,0 +1,35 @@
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* CDL Netlist:                                              *
+*                                                           *
+* Cell Name  : 06_INVA                                      *
+* Netlisted  : Mon Nov  2 16:27:23 2026                     *
+* PVS Version: 22.20-p031 Thu Nov 17 19:06:38 PST 2022      *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+*.LDD
+*.DEVTMPLT 0 MN(g45n1svt) _nmos1v ndiff_conn(D) poly_conn(G) ndiff_conn(S) psubstrate(B)
+*.DEVTMPLT 1 MP(g45p1svt) _pmos1v pdiff_conn(D) poly_conn(G) pdiff_conn(S) nwell_conn(B)
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: nmos1v_CDNS_2                                   *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt nmos1v_CDNS_2 D_drain_1 B 3
+** N=3 EP=3 FDC=1
+M0 D_drain_1 3 B B g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=13.2642 scb=0.0138924 scc=0.000676856 $X=0 $Y=0 $dt=0
+.ends nmos1v_CDNS_2
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: pmos1v_CDNS_3                                   *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt pmos1v_CDNS_3 D_drain_1 B 3 4
+** N=4 EP=4 FDC=1
+M0 D_drain_1 3 B B g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=75.5346 scb=0.0788741 scc=0.0096105 $X=0 $Y=0 $dt=1
+.ends pmos1v_CDNS_3
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: 06_INVA                                         *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt 06_INVA A VDD VSS Y
+** N=4 EP=4 FDC=2
+X0 Y VSS A nmos1v_CDNS_2 $T=1070 500 0 0 $X=490 $Y=300
+X1 Y VDD A VSS pmos1v_CDNS_3 $T=1070 1560 0 0 $X=390 $Y=1360
+.ends 06_INVA

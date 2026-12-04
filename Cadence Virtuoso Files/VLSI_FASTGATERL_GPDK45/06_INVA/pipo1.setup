@@ -1,0 +1,16 @@
+case	"preserve"
+convertDot	"node"
+convertPin	"geometryAndText"
+hierDepth	32
+labelCase	"preserve"
+labelDepth	32
+library	"VLSI_FASTGATERL_GPDK45"
+logFile	"/home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/PIPO1.LOG"
+maxVertices	2048
+pinAttNum	0
+runDir	"/home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA"
+strmFile	"/home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/06_INVA.gds"
+strmVersion	5
+techLib	"gpdk045"
+topCell	"06_INVA"
+view	"layout"

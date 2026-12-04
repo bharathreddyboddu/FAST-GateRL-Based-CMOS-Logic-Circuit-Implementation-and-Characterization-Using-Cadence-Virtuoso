@@ -1,0 +1,35 @@
+##############################################################################################################
+#####  
+#####                                         PVS LVS COMPARISON
+#####  
+#####  Version                       :   22.20-p031
+#####  NVN Run Start                 :   Mon Nov  2 16:27:26 2026
+#####  ERC Summary File              :   06_INVA.sum
+#####  Extraction Report File        :   06_INVA.rep
+#####  Comparison Report File        :   06_INVA.rep.cls
+#####  Top Cell                      :   06_INVA  <vs>  06_INVA
+#####  
+#####  Run Result                    :   MATCH
+#####  
+#####  Run Summary                   :   [WARN]  Extraction Warnings (refer to Extraction Report File)
+#####                                :   [INFO]  ERC Results: Empty
+#####  
+#####  Layout Design                 :   VLSI_FASTGATERL_GPDK45 06_INVA layout
+#####  Schematic File                :   /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/06_INVA.cdl (cdl)
+#####  Rules File                    :   /home/train/VLSI_FASTGATERL_GPDK45/my.rul
+#####                                :   /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/.technology.rul
+#####  Pin Swap File                 :   06_INVA.rep.cps
+#####  
+#####  Extraction CPU Time           :   0h 0m 0s - (0s)
+#####  Extraction Exec Time          :   0h 0m 7s - (7s)
+#####  Extraction Peak Memory Usage  :   28.00MB
+#####  NVN CPU Time                  :   0h 0m 0s - (0s)                 
+#####  NVN Exec Time                 :   0h 0m 1s - (1s)                 
+#####  NVN Peak Memory Usage         :   249.00MB
+#####  LVS Total CPU Time            :   0h 0m 0s - (0s)                 
+#####  LVS Total Exec Time           :   0h 0m 8s - (8s)                 
+#####  LVS Total Peak Memory Usage   :   249.00MB
+#####  
+##############################################################################################################
+
+

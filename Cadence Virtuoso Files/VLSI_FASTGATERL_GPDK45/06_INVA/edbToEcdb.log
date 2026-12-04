@@ -1,0 +1,17 @@
+
+/home/install/PVS222/tools.lnx86/pvs/bin/64bit/edbToEcdb Output Summary
+========================================================================
+
+Delete EDB      : N
+EDB Library dir : 06_INVA_20791.db
+ECDB dir        : ./
+Top Cell        : 06_INVA
+CDL netlist     : /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/svdb/06_INVA.net
+Layer map file  : /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/svdb/06_INVA.ecdbmap
+Text map file   : /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/svdb/06_INVA.ports
+Dependency map  : 06_INVA.lmap.perc
+Lvs file        : /home/train/VLSI_FASTGATERL_GPDK45/VLSI_FASTGATERL_GPDK45/06_INVA/svdb/06_INVA.lvsfile
+Float net file  : .06_INVA.info.softchk
+threads         : 32
+debug           : 0
+Source Library  : 06_INVA_20791
