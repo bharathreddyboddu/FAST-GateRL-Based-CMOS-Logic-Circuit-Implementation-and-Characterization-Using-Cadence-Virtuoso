@@ -1,0 +1,25 @@
+C g45p1svt(MOS) g45p1svt(MOS)
+N D D
+N G G
+N S S
+N B B
+
+C g45n1svt(MOS) g45n1svt(MOS)
+N D D
+N G G
+N S S
+N B B
+
+C "13_AND_BAR schematic VLSI_FASTGATERL_GPDK45" "13_AND_BAR layout VLSI_FASTGATERL_GPDK45"
+N net1 avC6
+N VDD VDD
+N GND GND
+N A A
+N B B
+N y_bar y_bar
+I NM1 avD2_1
+I NM0 avD2_2
+I PM2 avD10_3
+I PM1 avD10_2
+I PM0 avD10_1
+
