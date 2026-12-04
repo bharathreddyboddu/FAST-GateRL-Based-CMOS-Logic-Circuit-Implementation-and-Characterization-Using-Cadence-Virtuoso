@@ -1,0 +1,12 @@
+
+***** Begin Label Report *****
+
+ Label in cell '03_AND01 layout VLSI_FASTGATERL_GPDK45':
+  info: Assign pin label "GND" at (0.0300, 0.2000) to layer `metal1_conn'.
+  info: Assign pin label "B" at (0.0300, 1.0700) to layer `metal1_conn'.
+  info: Assign pin label "A" at (0.0300, 1.4200) to layer `metal1_conn'.
+  info: Assign pin label "Y" at (1.7150, 0.8100) to layer `metal1_conn'.
+  info: Assign pin label "VDD" at (0.8700, 1.7150) to layer `metal1_conn'.
+
+***** End of Label Report *****
+

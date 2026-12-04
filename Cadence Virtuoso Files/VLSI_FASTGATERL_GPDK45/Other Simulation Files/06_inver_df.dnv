@@ -1,0 +1,8 @@
+vuiLVSdebugRunInfo = list( nil
+   'layoutLibrary "VLSI_FASTGATERL_GPDK45"
+   'layoutCell "06_INVA"
+   'layoutView "layout"
+   'schematicLibrary "VLSI_FASTGATERL_GPDK45"
+   'schematicCell "06_INVA"
+   'schematicView "schematic"
+)
